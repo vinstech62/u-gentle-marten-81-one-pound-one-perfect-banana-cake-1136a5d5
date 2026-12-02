@@ -9,7 +9,6 @@ if (RECIPE.length < 1 || RECIPE.length > 1000 || RECIPE.trim().length === 0) {
 
 const outDir = "/output";
 fs.mkdirSync(outDir, { recursive: true });
-fs.chmodSync(outDir, 0o755);
 
 const outFile = path.join(outDir, "entry.txt");
 fs.writeFileSync(outFile, RECIPE, "utf8");
